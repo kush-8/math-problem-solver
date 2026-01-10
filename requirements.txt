@@ -1,7 +1,11 @@
 langchain
+langchain_groq
+langchain_classic
 langchain-openai
 langchain_community
 langchain_core
 python-dotenv
 streamlit
 openai
+wikipedia
+numexpr
